@@ -2,6 +2,10 @@
 
 Interactive demo built with **Three.js** and **GSAP**: six 3D cubes that follow the mouse.
 
+## Live demo
+
+View it in your browser: <https://cubo3d-jade.vercel.app/>
+
 ## How it works
 
 - `index.html` loads Three.js (via an import map) and GSAP (with ScrollTrigger and ScrollSmoother) from a CDN.
